@@ -1,0 +1,6 @@
+{
+  "name": "Shark Feeding Simulator",
+  "description": "An interactive underwater ocean simulator with sharks, fish, and humans, featuring smooth physics, feeding AI, and professional marine visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
